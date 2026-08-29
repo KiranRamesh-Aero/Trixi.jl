@@ -603,6 +603,7 @@ AdaptorAMR(mesh, dg::DG) = AdaptorL2(dg.basis)
 # General structs for discretizations based on the basic principle of
 # DGSEM (discontinuous Galerkin spectral element method)
 include("dgsem/dgsem.jl")
+include("dgsem/dgsem_ibl.jl")
 
 # Finite difference methods using summation by parts (SBP) operators
 # These methods are very similar to DG methods since they also impose interface
